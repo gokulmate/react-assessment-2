@@ -1,38 +1,86 @@
-.App {
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f5f5; 
+  color: #333;
+}
+
+.container{
+max-width: 1200px;
+margin: 0 auto;
+padding: 20px;
+font-family: Arial sans-serif;
+}
+
+h1 {
   text-align: center;
+  margin: 30px 0;
+  color: #333;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.category-buttons {
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  text-align: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.category-buttons .btn {
+  margin: 5px;
+  transition: 0.3s;
+  border-radius: 5px;
+  cursor: pointer;
+  border: 1px solid #007bff;
+  transition: all 0.3s ease;
+}
+
+
+.category-buttons .btn:hover,
+.category-buttons .btn.active {
+  transform: scale(1.05);
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.products-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.product-card {
+  background-color: #aba6a6;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 15px;
+  width: 250px;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+  transform: translateY(-5px);
+}
+.product-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+  object-fit: cover;
+}
+
+
+.product-card h5 {
+  font-weight: bold;
+  color: #007bff;
+  font-size: 1.1rem;
+  margin: 10px 0 5px 0;
+}
+
+.product-card p {
+  margin: 5px 0;
+  color: #555;
+  margin: 5px 0;
+  font-size: 0.9rem;
 }
